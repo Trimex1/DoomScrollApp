@@ -1,0 +1,5 @@
+
+# Gui
+WINDOW_WIDTH = 600
+WINDOW_HEIGHT = 500
+INSTAGRAM_PICTURE = "images/instagram.png"
